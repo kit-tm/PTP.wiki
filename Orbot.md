@@ -14,6 +14,7 @@ The list isn't complete and there might be more problems to encounter when migra
 *  No direct (control connection) access to Tor (unable to do things like close a circuit when PTP determines a broken connection)
 * User has to install additional app
 * Orbot has to run in the background (possibily showing a notification)
+* For platforms other than Android we still need a Tor binary and the code to manage it
 
 ## Necessary steps
 * Use OrbotHelper from [NetCipher](https://github.com/guardianproject/NetCipher)
