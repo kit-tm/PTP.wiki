@@ -54,4 +54,4 @@ Battery usage doesn't seem to be a problem.
 The total data consumed by PTP is too big (about 1MB/h). 
 When PTP only sends a little amount of messages, the ratio of user data to total data is about 0.01 - 0.015%.
 The ratio gets better, when PTP sends more messages. The overhead for each message doesn't seem to be big, but the general traffic of Tor seems to be high.
-Another evaluation has been done to identify how much traffic Tor uses when PTP doesn't send any message.
+Another [evaluation](https://github.com/kit-tm/PTP/wiki/Tor-network-usage) has been done to identify how much traffic Tor uses when PTP doesn't send any message.
