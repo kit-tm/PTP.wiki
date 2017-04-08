@@ -11,7 +11,7 @@ Some additional experiments have been done to check how much traffic Tor generat
 * No apps have been selected for transparent proxying
 
 | date  | runtime | setup | bytes total | average bytes |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | 02.02.17 |  06h16m | PTP | 5,43 MB | 0,87 MB/h|
 | 09.02.17 |  09h15m | Orbot without HS | 6,04 MB | 0,65 MB/h |
 | 15.02.17 | 9h16m | Orbot with HS | 13,88 MB | 1,50 MB/h |
